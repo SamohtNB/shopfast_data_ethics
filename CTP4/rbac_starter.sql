@@ -12,17 +12,67 @@ GRANT analyst TO ana; GRANT marketing TO mkt; GRANT data_science TO ds; GRANT su
 
 -- 2. TODO: make sure nobody but the admin can read schema raw (REVOKE ... FROM PUBLIC)
 --          and give USAGE on schema analytics to the 4 group roles
+REVOKE ALL ON SCHEMA raw FROM PUBLIC;
+REVOKE ALL ON SCHEMA analytics FROM PUBLIC;
+GRANT USAGE ON SCHEMA analytics TO analyst, marketing, data_science, support_fr;
 
 -- 3. TODO: view analytics.v_customers_masked for analysts:
 --          customer_id, first initial, email masked like c***@orange.fr (regexp_replace), country_code, loyalty_tier,
 --          birth decade instead of birth year. GRANT SELECT to analyst (+ analytics.orders)
+CREATE OR REPLACE VIEW analytics.v_customers_masked AS
+SELECT
+  customer_id,
+  LEFT(first_name, 1) AS first_initial,
+  regexp_replace(email, '(.)(.*)(@.*)', '\1***\3') AS email,
+  country_code,
+  loyalty_tier,
+  birth_year - MOD(birth_year, 10) AS birth_decade
+FROM analytics.customers;
+
+GRANT SELECT ON analytics.v_customers_masked TO analyst;
+GRANT SELECT ON analytics.orders TO analyst;
 
 -- 4. TODO: view analytics.v_marketing_audience: only customers with has_marketing_consent, only the columns
 --          an email campaign needs. GRANT SELECT to marketing
+CREATE OR REPLACE VIEW analytics.v_marketing_audience AS
+SELECT
+  customer_id,
+  first_name,
+  last_name,
+  email
+FROM analytics.customers
+WHERE has_marketing_consent = TRUE;
+
+GRANT SELECT ON analytics.v_marketing_audience TO marketing;
 
 -- 5. TODO: view analytics.v_ds_churn_features: replace customer_id by a SALTED hash
 --          encode(sha256(convert_to(customer_id::text || ':your-salt', 'UTF8')), 'hex'), add order features.
 --          GRANT SELECT to data_science
+CREATE OR REPLACE VIEW analytics.v_ds_churn_features AS
+SELECT
+  encode(sha256(convert_to(c.customer_id::text || ':your-salt', 'UTF8')), 'hex') AS customer_hash,
+  COALESCE(o.order_count, 0) AS order_count,
+  COALESCE(o.total_spent_eur, 0) AS total_spent_eur,
+  o.last_order_date
+FROM analytics.customers AS c
+LEFT JOIN (
+  SELECT
+    customer_id,
+    COUNT(*) AS order_count,
+    SUM(total_amount_eur) AS total_spent_eur,
+    MAX(order_date) AS last_order_date
+  FROM analytics.orders
+  GROUP BY customer_id
+) AS o USING (customer_id);
+
+GRANT SELECT ON analytics.v_ds_churn_features TO data_science;
 
 -- 6. TODO: support_fr may read customer_id, first_name, last_name, phone, country_code of FRENCH customers only:
 --          column-level GRANT + ALTER TABLE ... ENABLE ROW LEVEL SECURITY + CREATE POLICY ... USING (country_code = 'FR')
+ALTER TABLE analytics.customers ENABLE ROW LEVEL SECURITY;
+DROP POLICY IF EXISTS support_fr_policy ON analytics.customers;
+CREATE POLICY support_fr_policy ON analytics.customers
+  FOR SELECT
+  USING (country_code = 'FR');
+GRANT SELECT (customer_id, first_name, last_name, phone, country_code) ON
+  analytics.customers TO support_fr;
