@@ -1,17 +1,17 @@
 table,column,personal_data_Y_N,category_identifier_contact_demographic_financial_freetext_none,classification_public_internal_confidential_restricted,why,who_may_see_it_in_clear,masking_rule_for_others
-customers,customer_id,,,,,,
-customers,first_name,,,,,,
-customers,last_name,,,,,,
-customers,email,,,,,,
-customers,phone,,,,,,
-customers,birth_date,,,,,,
-customers,address,,,,,,
-customers,city,,,,,,
-customers,postal_code,,,,,,
-customers,country,,,,,,
-customers,marketing_consent,,,,,,
-customers,loyalty_tier,,,,,,
-payments,card_last4,,,,,,
-payments,amount,,,,,,
-support_tickets,message,,,,,,
-support_tickets,agent_notes,,,,,,
+customers,customer_id,Y,identifier,restricted,Stable ID linkable to a person so it remains personal data,shopfast_admin and analyst via v_customers_masked (join key only),Do not expose outside approved views; use a salted hash for data science
+customers,first_name,Y,contact,restricted,Directly identifies the customer,shopfast_admin; support_fr for French customers; marketing for consented recipients,Show first initial only to analysts and hide from other roles
+customers,last_name,Y,contact,restricted,Directly identifies the customer,shopfast_admin; support_fr for French customers,Hide from other roles
+customers,email,Y,contact,restricted,Direct contact detail that identifies the customer,shopfast_admin; marketing only for consented recipients,Mask local part such as c***@example.com and exclude from other views
+customers,phone,Y,contact,restricted,Direct contact detail that identifies the customer,shopfast_admin; support_fr for French customers,Mask all but the last two digits or exclude from other views
+customers,birth_date,Y,demographic,restricted,Full date of birth is identifying and may reveal age,shopfast_admin,Exclude from role views; use birth decade only when needed
+customers,address,Y,contact,restricted,Exact home address can identify and locate the customer,shopfast_admin,Exclude from role views; do not expose street-level address
+customers,city,Y,contact,confidential,Location can identify a customer when combined with other attributes,shopfast_admin,Generalize to region or exclude
+customers,postal_code,Y,demographic,confidential,Location is a quasi-identifier especially with birth date,shopfast_admin,Generalize to a broader area or exclude
+customers,country,Y,demographic,confidential,Country is linked to an identifiable customer,shopfast_admin; analyst via country_code; support_fr via French-only country_code,Expose normalized country_code only where needed
+customers,marketing_consent,Y,preference,confidential,Records the customer's marketing choice,shopfast_admin; marketing may use it to filter the consented audience,Expose eligibility only and never include non-consenting customers
+customers,loyalty_tier,Y,preference,confidential,Customer-linked profile and purchasing preference,shopfast_admin; analyst via v_customers_masked; marketing for consented recipients if needed,Generalize to a broad tier or exclude where not needed
+payments,card_last4,Y,financial,restricted,Partial payment-card detail remains linkable when stored with a transaction,shopfast_admin only; no payment role is defined in CTP4,Suppress completely or show ****
+payments,amount,Y,financial,confidential,Individual purchase amount is financial information when linked to an order and customer,shopfast_admin only; no payment role is defined in CTP4,Expose aggregates or rounded bands rather than individual amounts
+support_tickets,message,Y,freetext,restricted,Free text may contain contact details or special-category personal data,shopfast_admin; assigned support agents through an approved ticket view (not defined in CTP4),Exclude by default; redact identifiers and sensitive details before any approved sharing
+support_tickets,agent_notes,Y,freetext,restricted,Staff notes may contain personal or sensitive details and judgments,shopfast_admin; assigned support agents through an approved ticket view (not defined in CTP4),Exclude by default; restrict to the assigned case and redact unnecessary details

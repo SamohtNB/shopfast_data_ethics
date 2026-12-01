@@ -14,9 +14,10 @@ nlp = NlpEngineProvider(nlp_configuration={"nlp_engine_name": "spacy",
 analyzer = AnalyzerEngine(nlp_engine=nlp, supported_languages=["en"])
 # TODO 2: the default phone recognizer only knows some countries (print PhoneRecognizer().supported_regions).
 #         ShopFast also sells in Belgium and Spain: add PhoneRecognizer(supported_regions=["BE", "ES"]) to analyzer.registry.
+analyzer.registry.add(PhoneRecognizer(supported_regions=["BE", "ES"]))
 
 ENTITIES = ["PERSON", "EMAIL_ADDRESS", "PHONE_NUMBER", "IBAN_CODE", "CREDIT_CARD", "DATE_TIME", "LOCATION"]
-df = pd.read_csv("../shopfast-kit/data/support_tickets.csv", dtype=str).fillna("")
+df = pd.read_csv("../data/support_tickets.csv", dtype=str).fillna("")
 
 hits = []
 for _, row in df.iterrows():
@@ -29,5 +30,6 @@ hits.to_csv("pii_findings.csv", index=False)
 print(hits.groupby(["column", "entity"]).size().to_string())
 
 # TODO 3: open pii_findings.csv. Look at 20 DATE_TIME and PERSON findings: how many are real PII? (precision)
+
 # TODO 4: tune ENTITIES per column to remove the false positives - and re-run
 # TODO 5: redact the texts with presidio_anonymizer.AnonymizerEngine and save support_tickets_redacted.csv
