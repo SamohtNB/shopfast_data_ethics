@@ -1,4 +1,4 @@
-payment_id,order_id,payment_date,method,amount,currency,card_last4,status
+﻿payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 900001,700002,2026-10-08,apple_pay,217.38,EUR,,captured
 900002,700003,2026-04-11,bank_transfer,33.97,EUR,,captured
 900003,700004,2025-11-03,apple_pay,54.5,EUR,6552,captured
@@ -55,7 +55,7 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 900054,700058,2026-03-08,bank_transfer,139.04,EUR,7907,captured
 900055,700059,2025-01-17,card,65.76,EUR,4261,captured
 900056,700060,2025-03-12,card,29.78,EUR,1884,captured
-900057,700061,2026-06-24,card,343.41,EUR,5347,captured
+900057,700061,2026-06-24,card,343.41,EUR,,captured
 900058,700062,2026-01-20,card,293.22,EUR,,captured
 900059,700063,2026-08-11,paypal,131.52,EUR,,refunded
 900060,700064,2026-02-19,card,99.09,EUR,,captured
@@ -151,7 +151,7 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 900150,700156,2025-06-12,card,293.76,EUR,7549,captured
 900151,700157,2025-11-03,paypal,33.88,EUR,3848,captured
 900152,700158,2026-08-21,card,20.93,EUR,,captured
-900153,700159,2026-10-16,card,140.32,EUR,3909,captured
+900153,700159,2026-10-16,card,140.32,EUR,,captured
 900154,700160,2026-02-18,apple_pay,485.23,EUR,,captured
 900155,700161,2025-11-05,apple_pay,86.67,EUR,,captured
 900156,700162,2025-10-23,card,386.83,EUR,7680,captured
@@ -2527,7 +2527,7 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 902526,702676,2025-07-25,card,108.44,EUR,,captured
 902527,702677,2025-07-15,apple_pay,188.42,EUR,9837,captured
 902528,702678,2025-06-11,card,139.04,EUR,1480,captured
-902529,702679,2026-10-21,paypal,736.1,EUR,7568,refunded
+902529,702679,2026-10-21,paypal,736.1,EUR,,refunded
 902530,702680,2026-03-05,card,178.15,EUR,3222,refunded
 902531,702681,2025-05-23,bank_transfer,265.99,EUR,7657,captured
 902532,702682,2026-03-25,card,511.83,EUR,,captured
@@ -3635,7 +3635,7 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 903634,703850,2026-05-13,card,20.26,EUR,4727,refunded
 903635,703851,2026-02-21,paypal,153.34,EUR,5573,captured
 903636,703852,2026-05-18,card,171.48,EUR,8129,captured
-903637,703853,2025-09-17,bank_transfer,49.8,EUR,9903,captured
+903637,703853,2025-09-17,bank_transfer,49.8,EUR,,captured
 903638,703854,2026-05-05,card,178.15,EUR,4082,captured
 903639,703855,2026-01-23,paypal,651.29,EUR,,captured
 903640,703856,2025-02-20,paypal,178.15,EUR,,captured
@@ -4715,7 +4715,7 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 904714,705001,2025-04-18,card,163.5,EUR,1137,captured
 904715,705002,2026-03-08,bank_transfer,165.41,EUR,6439,captured
 904716,705003,2026-07-15,apple_pay,110.71,EUR,,captured
-904717,705004,2026-06-27,card,228.06,EUR,5103,captured
+904717,705004,2026-06-27,card,228.06,EUR,,captured
 904718,705005,2026-02-10,card,233.46,EUR,,captured
 904719,705006,2026-10-25,card,54.5,EUR,1740,captured
 904720,705007,2026-04-06,card,33.88,EUR,,captured

@@ -451,9 +451,3 @@ ticket_id,column,entity,text,score
 30419,message,PERSON,Matthias,0.85
 30419,message,PHONE_NUMBER,+49 608 466 845,0.4
 30420,message,PHONE_NUMBER,+33 6 25 12 07 34,0.4
-30421,message,EMAIL_ADDRESS,camille.rousseau@orange.fr,1.0
-30421,message,PERSON,Camille Rousseau,0.85
-30421,message,PHONE_NUMBER,+33 6 12 48 93 27,0.4
-30422,message,PERSON,Paul Bert,0.85
-30422,message,PERSON,Camille,0.85
-30422,agent_notes,DATE_TIME,1991-03-08,0.85

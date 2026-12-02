@@ -1,4 +1,4 @@
-customer_id,first_name,last_name,email,is_email_duplicate,phone,birth_date,address,city,postal_code,country,signup_date,marketing_consent,loyalty_tier
+﻿customer_id,first_name,last_name,email,is_email_duplicate,phone,birth_date,address,city,postal_code,country,signup_date,marketing_consent,loyalty_tier
 10001,Markus,Flantz,markus.flantz@,false,+49643321819,1986-02-25,Arne-Christoph-Straße 2-4,Querfurt,01815,DE,2025-02-27,true,bronze
 10002,André,Traore,andre.traore@web.de,false,+33608386379,1963-03-13,"9, boulevard Briand",Saint Éric,28242,FR,2024-05-17,true,silver
 10003,Silvester,Bonbach,silvester.bonbach@free.fr,false,+49623511615,1959-08-24,Zenta-Hartung-Gasse 346,Riesa,39099,DE,24/07/2022,true,gold
@@ -421,7 +421,6 @@ customer_id,first_name,last_name,email,is_email_duplicate,phone,birth_date,addre
 10420,Émile,Blin,emile.blinhotmail.com,false,+33633051728,1951-11-22,"1, rue Noël Klein",Gomes,18752,FR,05-06-2024,false,gold
 10421,Suzanne,Carlier,suzanne.carlier@proton.me,false,+33672233060,1990-01-06,"44, rue Dufour",Nicolas-sur-Meyer,94434,FR,2023-10-04,false,silver
 10422,Nancy,Klingelhöfer,nancy.klingelhofer@hotmail.com,false,+49631279757,07-11-1952,Hettnerstraße 69/62,Meißen,88914,DE,2025/04/01,false,platinum
-10423,Camille,Rousseau,camille.rousseau@orange.fr,true,+33612489327,1991-03-08,14 rue Paul Bert,Lyon,69003,FR,2022-05-17,true,gold
 10424,Lázaro,Pujol,lazaro.pujol@gmail.com,false,+34688608680,1965-08-27,Paseo de Gervasio Martí 65,Soria,41901,ES,2022-05-19,false,platinum
 10425,Romain,Delfosse,romain.delfosse@orange.fr,false,+32626490827,1953-06-23,6855 Guy Wells,Port Augustinshire,52565,BE,2023-08-03,false,bronze
 10426,Hermann-josef,Gierschner,hermann-josef.gierschner@yahoo.fr,false,+49698266570,10/06/1968,Jutta-Beer-Platz 749,Oschatz,48449,DE,2022-01-04,true,silver
@@ -1231,4 +1230,3 @@ customer_id,first_name,last_name,email,is_email_duplicate,phone,birth_date,addre
 11230,Céline,Gautier,celine.gautier@proton.me,true,+33690413797,1954-05-28,"865, avenue Sylvie Gilles",Dufour-sur-Ribeiro,01505,FR,2025-12-03,true,silver
 11231,Alexandria,Pineau,alexandria.pineau@orange.fr,true,+33679627570,2004-08-21,"763, chemin Vallet",Munoznec,24814,FR,2025-01-10,false,platinum
 11232,Guy,Rémy,guy.remy@hotmail.com,true,+33613753582,29/10/1992,"61, rue Rémy Lacroix",Jacquot,30455,FR,2025-01-24,true,platinum
-11233,Camille,Rousseau,camille.rousseau@orange.fr,true,+33612489327,1991-03-08,14 rue Paul Bert,Lyon,69003,FR,2025-06-20,true,gold

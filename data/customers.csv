@@ -1,4 +1,4 @@
-customer_id,first_name,last_name,email,phone,birth_date,address,city,postal_code,country,signup_date,marketing_consent,loyalty_tier
+﻿customer_id,first_name,last_name,email,phone,birth_date,address,city,postal_code,country,signup_date,marketing_consent,loyalty_tier
 10328,Alain,Boutin,alain.boutin@gmail.com,+33 6 28 32 68 42,1956-08-31,"29, rue de Rolland",Jacquot,63965,FR,2023-08-29,true,gold
 10524,Thérèse,Hubert,therese.hubert@outlook.com,06.32.83.38.98,1999-01-23,"875, rue Thierry",Bernard,42673,fr,2021-07-29,true,bronze
 10125,Célina,Lemaire,celina.lemaire@gmx.de,06.65.40.51.53,09-04-1986,"58, avenue Charlotte Berger",Courtois-les-Bains,20610,FR,2021-03-31,true,bronze
@@ -676,7 +676,6 @@ customer_id,first_name,last_name,email,phone,birth_date,address,city,postal_code
 10046,Pénélope,Dumont,penelope.dumont@web.de,06 53 10 03 30,1986/01/03,"78, rue de Marie",Saint ÉmilieVille,33265,france ,2021-04-17,true,silver
 10174,Thierry,Benard,thierry.benard@gmail.com,+33 6 73 83 02 84,1952-05-24,"23, boulevard Alexandrie Noël",Baudry,64317,FR,04-04-2023,true,gold
 10023,Bertrand,Guillot,bertrand.guillot@yahoo.fr,+33 6 79 91 18 38,2001-03-08,"91, rue Delmas",Dias-les-Bains,11187,france ,2021-01-20,false,bronze
-10423,Camille,Rousseau,camille.rousseau@orange.fr,+33 6 12 48 93 27,1991-03-08,14 rue Paul Bert,Lyon,69003,FRA,2022-05-17,true,gold
 11203,Damian,Weihmann,damian.weihmann@outlook.com,+49621298338,2007-11-20,Wilhelm-Nohlmans-Weg 7,Dinkelsbühl,18146,DE,2025-02-14,true,platinum
 11114,Margitta,Trubin,margitta.trubin@free.fr,,1997-09-04,Anselm-Kobelt-Allee 86/40,Jessen,45672,DE,22/07/2024,true,silver
 10911,Zaira,Iñiguez,zaira.iniguez@yahoo.fr,+34695298006,1979-10-16,Urbanización de Evaristo Peláez 50 Piso 0 ,Lugo,36248,ES,2024-06-10,true,gold
@@ -760,7 +759,6 @@ customer_id,first_name,last_name,email,phone,birth_date,address,city,postal_code
 10164,  FRANCK ,Sauvage,franck.sauvage@gmail.com,06 53 01 74 26,1977-08-11,"147, avenue Maréchal",TorresBourg,78144,FR,2022-06-20,true,gold
 11228,Aimé,Moulin,aime.moulin@free.fr,0033684884021,1998-06-18,"521, avenue Agnès Lombard",Fernandes,60449,FR,2025-06-09,true,gold
 10693,Paulette,Dufour,paulette.dufour@hotmail.com,06.64.02.70.11,1976-03-02,"938, rue Guérin",Diallo,25599,France,2025-03-13,false,platinum
-11233,camille,ROUSSEAU,camille.rousseau@orange.fr,+33 6 12 48 93 27,1991-03-08,14 rue Paul Bert,Lyon,69003,FRA,2025-06-20,true,gold
 10912,Cindy,Toussaint,cindy.toussaint@web.de,+32608358328,1948-03-23,352 Klein Extensions Apt. 846,North Sofiaberg,16449,BE,2021-05-10,true,silver
 10386,Anne-Sophie,Peeters,anne-sophie.peeters@outlook.com,+32608814743,14/07/1995,11350 Pire Ferry,Catherineville,88606,BE,2024-07-12,true,silver
 10287,Eva María,Campoy,,+34 646 022 356,1961-06-17,Acceso de Curro Montenegro 8,Segovia,25426,ES,2023-12-22,false,silver

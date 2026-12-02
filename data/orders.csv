@@ -1,4 +1,4 @@
-order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
+﻿order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 700001,10410,2026-04-05,pending,mobile_app,FR,28.22
 700002,10845,2026-10-08,delivered,mobile_app,BE,217.38
 700003,10135,2026-04-11,delivered,mobile_app,BE,33.97
@@ -59,7 +59,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 700058,10211,2026-03-07,delivered,web,FR,139.04
 700059,10832,2025-01-17,delivered,web,BE,65.76
 700060,10009,2025-03-11,delivered,web,DE,29.78
-700061,10423,2026-06-24,delivered,web,FR,343.41
+700061,,2026-06-24,delivered,web,FR,343.41
 700062,10116,2026-01-20,delivered,marketplace,ES,293.22
 700063,10253,2026-08-10,returned,marketplace,BE,131.52
 700064,10616,2026-02-19,shipped,web,BE,99.09
@@ -158,7 +158,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 700156,10440,2025-06-12,delivered,web,FR,293.76
 700157,10612,2025-11-02,shipped,web,BE,33.88
 700158,10112,2026-08-21,delivered,marketplace,ES,20.93
-700159,10423,2026-10-15,shipped,web,FR,140.32
+700159,,2026-10-15,shipped,web,FR,140.32
 700160,10786,2026-02-18,delivered,web,FR,485.23
 700161,10853,2025-11-04,delivered,web,FR,86.67
 700162,10327,2025-10-23,delivered,web,FR,386.83
@@ -1572,7 +1572,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 701566,10603,2026-08-21,cancelled,mobile_app,FR,29.59
 701567,11014,2025-06-10,returned,mobile_app,FR,336.12
 701568,10900,2026-10-24,delivered,web,DE,125.37
-701569,10423,2025-04-20,delivered,web,FR,168.3
+701569,,2025-04-20,delivered,web,FR,168.3
 701570,10454,2025-07-13,delivered,marketplace,FR,228.06
 701571,11108,2025-01-12,delivered,web,FR,184.31
 701572,10566,2025-09-04,shipped,web,FR,188.42
@@ -2684,7 +2684,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 702676,10016,2025-07-24,delivered,mobile_app,FR,108.44
 702677,10138,2025-07-15,delivered,mobile_app,DE,188.42
 702678,10617,2025-06-11,delivered,web,FR,139.04
-702679,10423,2026-10-20,cancelled,marketplace,DE,736.1
+702679,,2026-10-20,cancelled,marketplace,DE,736.1
 702680,10627,2026-03-05,returned,web,FR,178.15
 702681,10436,2025-05-23,delivered,marketplace,ES,265.99
 702682,10728,2026-03-25,delivered,web,FR,511.83
@@ -2778,7 +2778,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 702770,10140,2025-07-12,delivered,marketplace,FR,719.87
 702771,11074,2025-10-06,delivered,mobile_app,FR,200.25
 702772,10220,2026-10-26,delivered,web,DE,51.49
-702773,11233,2025-03-04,delivered,mobile_app,BE,54.5
+702773,,2025-03-04,delivered,mobile_app,BE,54.5
 702774,10302,2026-03-12,delivered,mobile_app,BE,99.09
 702775,10549,2025-11-04,delivered,marketplace,FR,416.82
 702776,11162,2025-02-15,shipped,web,FR,244.57
@@ -3485,7 +3485,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 703477,10435,2026-04-08,cancelled,mobile_app,FR,187.39
 703478,11087,2026-07-05,shipped,mobile_app,FR,67.39
 703479,10648,2025-06-22,pending,web,FR,376.11
-703480,10423,2025-02-15,delivered,web,DE,224.8
+703480,,2025-02-15,delivered,web,DE,224.8
 703481,10073,2025-02-06,shipped,marketplace,FR,29.78
 703482,10441,2025-04-21,cancelled,mobile_app,FR,589.63
 703483,10445,2025-02-12,delivered,mobile_app,FR,209.74
@@ -3744,7 +3744,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 703736,10688,2025-10-26,returned,marketplace,FR,243.5
 703737,10474,2025-09-15,delivered,mobile_app,FR,200.5
 703738,11135,2025-03-05,delivered,web,FR,192.63
-703739,10423,2025-04-21,delivered,web,BE,122.74
+703739,,2025-04-21,delivered,web,BE,122.74
 703740,10082,2025-12-21,delivered,mobile_app,FR,572.49
 703741,10129,2025-09-24,delivered,marketplace,FR,29.64
 703742,10266,2026-02-26,delivered,marketplace,ES,311.16
@@ -3858,7 +3858,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 703850,10887,2026-05-13,returned,web,FR,20.26
 703851,10387,2026-02-21,delivered,web,ES,153.34
 703852,10607,2026-05-18,delivered,web,FR,171.48
-703853,10423,2025-09-17,delivered,web,FR,49.8
+703853,,2025-09-17,delivered,web,FR,49.8
 703854,10190,2026-05-05,delivered,mobile_app,FR,178.15
 703855,11194,2026-01-23,delivered,web,FR,651.29
 703856,10339,2025-02-20,delivered,web,BE,178.15
@@ -5009,7 +5009,7 @@ order_id,customer_id,order_date,status,channel,shipping_country,total_amount_eur
 705001,10876,2025-04-18,delivered,web,DE,163.5
 705002,10130,2026-03-08,delivered,web,DE,165.41
 705003,11215,2026-07-15,delivered,web,FR,110.71
-705004,11233,2026-06-27,delivered,web,FR,228.06
+705004,,2026-06-27,delivered,web,FR,228.06
 705005,10366,2026-02-10,delivered,web,FR,233.46
 705006,10539,2026-10-25,delivered,web,FR,54.5
 705007,10605,2026-04-05,delivered,mobile_app,FR,33.88

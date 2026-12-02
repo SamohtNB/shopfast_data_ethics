@@ -1,4 +1,4 @@
-ticket_id,customer_id,created_at,channel,subject,message,agent_notes
+﻿ticket_id,customer_id,created_at,channel,subject,message,agent_notes
 30001,10327,2026-07-10T10:30,phone,Damaged item,"Great service, thank you!","Customer born 1949-05-28, verified identity."
 30002,10814,2026-04-12T23:07,phone,Where is my order?,"Hello, my order 700043 has not arrived. You can call me on 06 25 10 50 53 any time. Thanks, Victoire",
 30003,10807,2026-04-21T14:26,email,Payment declined,"Hello, my order 701180 has not arrived. You can call me on +49 672 240 299 any time. Thanks, Harro",VIP customer - gold tier.
@@ -419,5 +419,3 @@ ticket_id,customer_id,created_at,channel,subject,message,agent_notes
 30418,10708,2026-08-25T12:45,phone,Wrong size,"I want to return order 703021, wrong size.",
 30419,10601,2026-04-09T13:00,phone,Invoice request,"Hello, my order 700430 has not arrived. You can call me on +49 608 466 845 any time. Thanks, Matthias","Called back, resolved."
 30420,11019,2026-07-30T16:10,chat,Refund request,"Hello, my order 702078 has not arrived. You can call me on +33 6 25 12 07 34 any time. Thanks, François",
-30421,10423,2026-10-02T09:14,email,Delete my account,"Hello, I no longer want to use ShopFast. Please delete all my data. Camille Rousseau, camille.rousseau@orange.fr, +33 6 12 48 93 27",
-30422,10423,2026-06-11T17:40,chat,Change delivery address,"Hi, please deliver order to 14 rue Paul Bert, 69003 Lyon. Camille","Customer born 1991-03-08, verified identity."
