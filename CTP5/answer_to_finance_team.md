@@ -1,0 +1,5 @@
+Hi Payments team — please don’t change the meaning of amount in place. The current contract defines it as euros with two decimals, and changing its unit, type, or name is a breaking change.
+
+For a safe migration, first publish a backward-compatible 1.1.x transition contract: keep amount in euros and add an optional integer amount_cents. Dual-publish both fields, validate that amount_cents equals amount × 100, and give Finance and the data-platform consumers time to migrate. Agree on and communicate a cutover date with them; no date is specified in the current exercise files.
+
+Once consumers are ready, publish 2.0.0 with cents as the canonical required field and retire amount. Update the contract documentation and quality checks for cents, and have both payments and finance-data owners approve the change.

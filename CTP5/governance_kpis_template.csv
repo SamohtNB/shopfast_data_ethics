@@ -1,0 +1,8 @@
+kpi,definition_plain_words,formula_from_snapshots,target,owner_who_acts_when_red,value_W43,status_W43,value_W48,status_W48,action_for_W48_red_owner_due_date
+Ownership coverage,Share of data models with an assigned accountable owner,models_with_owner / models_total * 100,100%,Data Council / Domain Data Owners,28.57%,RED,100.00%,GREEN,
+Documentation coverage,Share of data columns with documentation,columns_documented / columns_total * 100,95%,Data Stewards,12.90%,RED,87.10%,AMBER,
+PII protection,Share of PII columns masked for analysts,pii_columns_masked_for_analysts / pii_columns_total * 100,100%,Data Access Custodian,0.00%,RED,100.00%,GREEN,
+Quality test pass rate,Share of data quality tests passing,quality_tests_passing / quality_tests_total * 100,95%,Data Product Stewards,75.00%,RED,86.36%,AMBER,
+Timeliness,Share of gold data loads completed on time,gold_loads_on_time / gold_loads_total * 100,95%,Data Platform Custodian,60.00%,RED,80.00%,RED,"W48 RED: Data Platform Custodian to investigate the late gold load and restore 5/5 on-time loads by 2026-12-11."
+Access review,Share of open access grants reviewed in the last 90 days (snapshot-based proxy),access_grants_reviewed_last_90d / open_access_grants * 100,100%,Access Grant Owners,14.29%,RED,75.00%,RED,"W48 RED: Access Grant Owners to review all 8 open grants and record each decision by 2026-12-11."
+DSAR on time,Share of received DSARs closed within 30 days (N/A if none received),dsar_closed_within_30d / dsar_received * 100,100%,Privacy Owner / DPO,0.00%,RED,100.00%,GREEN,
